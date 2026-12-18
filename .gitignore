@@ -1,0 +1,19 @@
+# segredos
+.env
+dbt/profiles.yml
+dbt/.user.yml
+config/airflow.cfg
+
+# airflow runtime
+logs/
+plugins/__pycache__/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# python
+__pycache__/
+*.pyc
+.venv/

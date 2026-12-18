@@ -1,0 +1,28 @@
+services:
+  airflow-apiserver:
+    build: .
+    image: olist-airflow:local
+    volumes:
+      - ./dbt:/opt/airflow/dbt
+    ports:
+      - "8081:8080"
+  airflow-scheduler:
+    build: .
+    image: olist-airflow:local
+    volumes:
+      - ./dbt:/opt/airflow/dbt
+  airflow-worker:
+    build: .
+    image: olist-airflow:local
+    volumes:
+      - ./dbt:/opt/airflow/dbt
+  airflow-triggerer:
+    build: .
+    image: olist-airflow:local
+    volumes:
+      - ./dbt:/opt/airflow/dbt
+  airflow-dag-processor:
+    build: .
+    image: olist-airflow:local
+    volumes:
+      - ./dbt:/opt/airflow/dbt
