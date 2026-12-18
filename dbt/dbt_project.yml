@@ -8,6 +8,9 @@ test-paths: ["tests"]
 seed-paths: ["seeds"]
 target-path: "target"
 clean-targets: ["target", "dbt_packages"]
+seeds:
+  olist_medallion:
+    +schema: bronze
 models:
   olist_medallion:
     bronze:
